@@ -25,10 +25,10 @@ If we have the names A, B and C.
 We compared A and B and found that B is a variation of A.
 Now we just have to compare either A or B to C, but not both.
 
-So I have decided on a Tree-like design, where every name is a branch. That way we have the ability to *merge* branches, 
+So I have decided on a Tree-like design, where every name is a branch. That way we have the ability to ***merge*** branches, 
 as we identify some as variations of others. After that, the amount of unique names are simply the amount of branches!
 Simple yet elegant.
 
 Examples:
 
-A---b
+A***B
