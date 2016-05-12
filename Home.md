@@ -29,6 +29,46 @@ So I have decided on a Tree-like design, where every name is a branch. That way 
 as we identify some as variations of others. After that, the amount of unique names are simply the amount of branches!
 Simple yet elegant.
 
-Examples:
+Examples [where A, B and C are 3 full names]:
 
-A***B
+(A, B and C are all unique)
+A   B   C
+|   |   |
+|   |   |
+We have 3 unique names.
+
+(B is a variation of A. B ***merged*** into A)
+A   B   C
+|___|   |
+|       |
+We have 2 unique names.
+
+(A and C are variations of B)
+A   B   c
+|   |   |
+|___|___|
+    |
+    |
+We have only one unique name.
+
+On this idea the entire program was designed.
+
+But the challenge can be inferred in different ways, so I'll clarify exactly what mine does:
+1. It only counts middle names that appear in the first-name variables. The rules specifically said that billFirstName and
+and shipFirstName could include middle names, yet said nothing about the last names.
+So if you would compare 
+first name: Deborah S
+last name: Smith
+
+to 
+
+first name: Deborah
+last name: S Smith
+The result would be 2 different unique names.
+
+2. The program will check for typos in every part of the names. 
+That means that both:
+"Jogn Smith" & "John Smith";
+"John Dmith" & "John Smith"
+are unique names.
+ 
